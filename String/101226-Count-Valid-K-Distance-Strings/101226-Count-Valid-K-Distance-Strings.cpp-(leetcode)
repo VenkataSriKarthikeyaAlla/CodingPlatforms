@@ -1,0 +1,28 @@
+#include<cmath>
+class Solution {
+public:
+    int countValidStrings(int n, int k) {
+        int v=0;
+        long long ret=1;
+        for(int i=1;i<=n;i++)
+        {
+            if(i+k<=n)
+            {
+                v++;
+            }
+        }
+        for(int i=1;i<=n;i++)
+        {
+            if(v>0)
+            {
+                ret=((ret*25)%(1000000007));
+                v--;
+            }
+            else
+            {
+                ret=((ret*26)%(1000000007));
+            }
+        }
+        return ret;
+    }
+};
