@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 53**
+**Total Solved: 54**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,6 +11,7 @@
 | Linked-List | 2 |
 | Hash-Table | 2 |
 | Mathematics | 6 |
+| Two-Pointers | 1 |
 | Bit-Manipulation | 1 |
 | Other | 5 |
 
@@ -164,6 +165,11 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222413%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/)
+
+## Two-Pointers
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223884%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
+- [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/)
 
 ## Bit-Manipulation
 
