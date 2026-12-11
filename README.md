@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 55**
+**Total Solved: 56**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 33 |
+| Array | 34 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 2 |
@@ -31,6 +31,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220150%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220888%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221475%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/)
