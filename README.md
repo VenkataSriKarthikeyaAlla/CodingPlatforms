@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 56**
+**Total Solved: 57**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 34 |
+| Array | 35 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 2 |
@@ -70,6 +70,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223411%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221200%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223736%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/)
