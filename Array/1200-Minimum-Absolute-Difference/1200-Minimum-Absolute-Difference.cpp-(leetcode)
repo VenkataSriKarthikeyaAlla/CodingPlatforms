@@ -1,0 +1,25 @@
+class Solution {
+public:
+    vector<vector<int>> minimumAbsDifference(vector<int>& arr) {
+        vector<vector<int>>a;
+        sort(arr.begin(),arr.end());
+        int s=abs(arr[0]-arr[1]);
+        for(int i=0;i<arr.size()-1;i++)
+        {
+            int j=i+1;
+                int v=abs(arr[i]-arr[j]);
+                if(s>v)
+                {
+                    a.clear();
+                }
+                if(s>=v)
+                {
+                    s=v;
+                    int x=(arr[i]>arr[j])?arr[i]:arr[j];
+                    int y=(arr[i]<arr[j])?arr[i]:arr[j];
+                    a.push_back(vector<int>{y,x});
+                }
+        }
+        return a;
+    }
+};
