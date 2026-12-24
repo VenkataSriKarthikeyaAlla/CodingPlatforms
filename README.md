@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 58**
+**Total Solved: 59**
 
 | Topic | Solved |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 2 |
-| Mathematics | 7 |
+| Mathematics | 8 |
 | Two-Pointers | 1 |
 | Bit-Manipulation | 1 |
 | Other | 5 |
@@ -171,6 +171,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222427%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220507%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Perfect Number](https://leetcode.com/problems/perfect-number/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222413%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/)
