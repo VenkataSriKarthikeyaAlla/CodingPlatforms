@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 59**
+**Total Solved: 60**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 36 |
+| Array | 37 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 2 |
@@ -25,6 +25,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223895%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220204%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Count Primes](https://leetcode.com/problems/count-primes/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223217%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/)
