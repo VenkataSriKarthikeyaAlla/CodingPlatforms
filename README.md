@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 62**
+**Total Solved: 63**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 38 |
 | String | 4 |
 | Linked-List | 2 |
-| Hash-Table | 2 |
+| Hash-Table | 3 |
 | Mathematics | 9 |
 | Two-Pointers | 1 |
 | Bit-Manipulation | 1 |
@@ -160,6 +160,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223120%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220451%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
 
 ## Mathematics
 
