@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 61**
+**Total Solved: 62**
 
 | Topic | Solved |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 2 |
-| Mathematics | 8 |
+| Mathematics | 9 |
 | Two-Pointers | 1 |
 | Bit-Manipulation | 1 |
 | Other | 5 |
@@ -186,6 +186,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223360%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223894%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)
 
 ## Two-Pointers
 
