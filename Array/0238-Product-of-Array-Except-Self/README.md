@@ -83,17 +83,20 @@ All Submissions
 Accepted25 / 25 testcases passed
 
 Alla_Venkata_Sri_Karthikeya
-submitted at Dec 28, 2026 18:50
+submitted at Dec 28, 2026 18:52
+
+Go Premium and Save 56%
+✨ Unlock the full LeetCode experience for just ₹666.58/mo.
 
 Runtime
 
-2ms
-Beats61.05%
+3ms
+Beats31.91%
 
 Memory
 
-41.70MB
-Beats33.22%
+41.50MB
+Beats34.66%
 
 Code
 C++
@@ -135,15 +138,69 @@ C++
 
 View more
 
+More challenges
+
+42. Trapping Rain Water
+152. Maximum Product Subarray
+2163. Minimum Difference in Sums After Removal of Elements
+
 0/5
 
 Runtime
 Memory
 Notes
 
-24
+28
 Accepted
 a few seconds ago
+
+C++
+
+3 ms
+
+41.5 MB
+
+Notes
+
+27
+Accepted
+a few seconds ago
+
+C++
+
+3 ms
+
+41.8 MB
+
+Notes
+
+26
+Accepted
+a few seconds ago
+
+C++
+
+4 ms
+
+41.6 MB
+
+Notes
+
+25
+Accepted
+2 minutes ago
+
+C++
+
+3 ms
+
+41.9 MB
+
+Notes
+
+24
+Accepted
+2 minutes ago
 
 C++
 
@@ -155,7 +212,7 @@ Notes
 
 23
 Accepted
-a few seconds ago
+3 minutes ago
 
 C++
 
@@ -167,7 +224,7 @@ Notes
 
 22
 Accepted
-2 minutes ago
+4 minutes ago
 
 C++
 
@@ -179,7 +236,7 @@ Notes
 
 21
 Accepted
-2 minutes ago
+4 minutes ago
 
 C++
 
@@ -191,7 +248,7 @@ Notes
 
 20
 Accepted
-3 minutes ago
+5 minutes ago
 
 C++
 
@@ -203,7 +260,7 @@ Notes
 
 19
 Accepted
-7 minutes ago
+9 minutes ago
 
 C++
 
@@ -215,7 +272,7 @@ Notes
 
 18
 Accepted
-7 minutes ago
+9 minutes ago
 
 C++
 
@@ -227,7 +284,7 @@ Notes
 
 17
 Accepted
-7 minutes ago
+9 minutes ago
 
 C++
 
@@ -239,7 +296,7 @@ Notes
 
 16
 Accepted
-7 minutes ago
+9 minutes ago
 
 C++
 
@@ -251,7 +308,7 @@ Notes
 
 15
 Accepted
-7 minutes ago
+9 minutes ago
 
 C++
 
@@ -263,7 +320,7 @@ Notes
 
 14
 Accepted
-8 minutes ago
+10 minutes ago
 
 C++
 
@@ -275,7 +332,7 @@ Notes
 
 13
 Accepted
-8 minutes ago
+10 minutes ago
 
 C++
 
@@ -287,7 +344,7 @@ Notes
 
 12
 Accepted
-8 minutes ago
+10 minutes ago
 
 C++
 
@@ -299,7 +356,7 @@ Notes
 
 11
 Accepted
-16 minutes ago
+18 minutes ago
 
 C++
 
@@ -311,7 +368,7 @@ Notes
 
 10
 Accepted
-17 minutes ago
+19 minutes ago
 
 C++
 
@@ -323,61 +380,13 @@ Notes
 
 9
 Accepted
-17 minutes ago
+19 minutes ago
 
 C++
 
 3 ms
 
 41.7 MB
-
-Notes
-
-8
-Accepted
-17 minutes ago
-
-C++
-
-3 ms
-
-41.8 MB
-
-Notes
-
-7
-Accepted
-18 minutes ago
-
-C++
-
-2 ms
-
-41.7 MB
-
-Notes
-
-6
-Accepted
-18 minutes ago
-
-C++
-
-5 ms
-
-41.7 MB
-
-Notes
-
-5
-Accepted
-18 minutes ago
-
-C++
-
-1 ms
-
-41.8 MB
 
 Notes
 
@@ -437,7 +446,7 @@ vector<int>k;
 for(int i=0;i<nums.size();i++)
 
 In the editor, Tab inserts indentation. Press Ctrl+M to toggle whether Tab moves focus out of the editor. Press Ctrl+' to run the code. Press Ctrl+Enter to submit.
-Restored from localUpgrade to Cloud Saving
+Saved
 Ln 1, Col 1
 
 You must run your code first
@@ -445,6 +454,8 @@ You must run your code first
 FindHeaderBarSize
 FindTabBarSize
 FindBorderBarSize
+
+Submission finished: Accepted, 25 / 25 testcases passed
 
 ## Problem Link
 
