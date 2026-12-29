@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 64**
+**Total Solved: 65**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 39 |
+| Array | 40 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -76,6 +76,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221200%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223964%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223736%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/)
