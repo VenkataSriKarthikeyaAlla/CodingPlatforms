@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 66**
+**Total Solved: 67**
 
 | Topic | Solved |
 | --- | ---: |
@@ -12,6 +12,7 @@
 | Hash-Table | 3 |
 | Mathematics | 9 |
 | Two-Pointers | 1 |
+| Binary-Search | 1 |
 | Bit-Manipulation | 1 |
 | Other | 5 |
 
@@ -206,6 +207,11 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223884%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
 - [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/)
+
+## Binary-Search
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220278%22%2C%22topic%22%3A%22Binary-Search%22%7D -->
+- [First Bad Version](https://leetcode.com/problems/first-bad-version/)
 
 ## Bit-Manipulation
 
