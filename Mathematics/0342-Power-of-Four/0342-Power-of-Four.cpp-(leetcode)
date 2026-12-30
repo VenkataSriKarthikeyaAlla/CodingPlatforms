@@ -1,0 +1,28 @@
+class Solution {
+public:
+    bool isPowerOfFour(int n) {
+       if(n==1)
+       {
+            return true;
+       }
+       string a;
+       int v=0;
+       while(n)
+       {
+            v+=n%2;
+            a.push_back(n%2+'0');
+            n/=2;
+       }
+       if(v==1)
+       {
+            for(int i=2;i<a.size();i+=2)
+            {
+                if(a[i]=='1')
+                {
+                    return true;
+                }
+            }
+       }
+       return false;
+    }
+};
