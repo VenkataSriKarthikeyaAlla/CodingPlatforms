@@ -6,20 +6,18 @@ public:
         {
             a[arr[i]]++;
         }
-        string ret="";
         for(int i=0;i<arr.size();i++)
         {
             if(a[arr[i]]==1)
             {
                 k--;
-            }
-            if(k==0)
-            {
-                ret=arr[i];
-                break;
+                if(k==0)
+                {
+                    return arr[i];
+                }
             }
         }
-        return ret;
+        return "";
         
     }
 };
