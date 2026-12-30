@@ -1,0 +1,21 @@
+class Solution {
+public:
+    vector<int> sortArrayByParityII(vector<int>& nums) {
+            vector<int>a(nums.size(),0);
+            int k1=0,k2=1;
+            for(int i=0;i<nums.size();i++)
+            {
+                if(nums[i]%2==0)
+                {
+                    a[k1]=nums[i];
+                    k1+=2;
+                }
+                else
+                {
+                    a[k2]=nums[i];
+                    k2+=2;
+                }
+            }
+            return a;
+    }
+};
