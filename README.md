@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 67**
+**Total Solved: 68**
 
 | Topic | Solved |
 | --- | ---: |
@@ -10,7 +10,7 @@
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
-| Mathematics | 9 |
+| Mathematics | 10 |
 | Two-Pointers | 1 |
 | Binary-Search | 1 |
 | Bit-Manipulation | 1 |
@@ -193,6 +193,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220507%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Perfect Number](https://leetcode.com/problems/perfect-number/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220342%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Power of Four](https://leetcode.com/problems/power-of-four/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222413%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/)
