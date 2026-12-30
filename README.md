@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 72**
+**Total Solved: 73**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 45 |
+| Array | 46 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -17,6 +17,9 @@
 | Other | 5 |
 
 ## Array
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220455%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Assign Cookies](https://leetcode.com/problems/assign-cookies/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220605%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)
