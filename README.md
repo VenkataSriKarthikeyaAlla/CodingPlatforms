@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 71**
+**Total Solved: 72**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 44 |
+| Array | 45 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -56,6 +56,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221051%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Height Checker](https://leetcode.com/problems/height-checker/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220349%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221431%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
