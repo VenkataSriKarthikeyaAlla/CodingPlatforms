@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 65**
+**Total Solved: 66**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 40 |
+| Array | 41 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -55,6 +55,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221431%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222053%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223105%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/)
