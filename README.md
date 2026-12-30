@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 68**
+**Total Solved: 69**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 41 |
+| Array | 42 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -53,6 +53,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223866%22%2C%22topic%22%3A%22Array%22%7D -->
 - [First Unique Even Element](https://leetcode.com/problems/first-unique-even-element/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221051%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Height Checker](https://leetcode.com/problems/height-checker/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221431%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
