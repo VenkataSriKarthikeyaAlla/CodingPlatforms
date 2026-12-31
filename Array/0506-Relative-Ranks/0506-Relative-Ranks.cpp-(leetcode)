@@ -1,0 +1,30 @@
+class Solution {
+public:
+    vector<string> findRelativeRanks(vector<int>& score) {
+        vector<int> sc(score.begin(),score.end());
+        sort(sc.begin(),sc.end(),[](auto a,auto b){
+            if(a>b)
+            {
+                return true;
+            }
+            return false;
+        });
+        map<int,string>a;
+        if(score.size()>0)
+        a[sc[0]]="Gold Medal";
+        if(score.size()>1)
+        a[sc[1]]="Silver Medal";
+        if(score.size()>2)
+        a[sc[2]]="Bronze Medal";
+        for(int i=3;i<sc.size();i++)
+        {
+            a[sc[i]]=to_string(i+1);
+        }
+        vector<string>r;
+        for(int i=0;i<sc.size();i++)
+        {
+            r.push_back(a[score[i]]);
+        }
+        return r;
+    }
+};
