@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 78**
+**Total Solved: 79**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 50 |
+| Array | 51 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -78,6 +78,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222053%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220747%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223105%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/)
