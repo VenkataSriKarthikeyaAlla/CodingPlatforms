@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 77**
+**Total Solved: 78**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 49 |
+| Array | 50 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -51,6 +51,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220162%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220744%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221385%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/)
