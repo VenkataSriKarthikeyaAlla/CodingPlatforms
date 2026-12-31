@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 73**
+**Total Solved: 74**
 
 | Topic | Solved |
 | --- | ---: |
@@ -10,6 +10,7 @@
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
+| Graph | 1 |
 | Mathematics | 10 |
 | Two-Pointers | 1 |
 | Binary-Search | 1 |
@@ -188,6 +189,11 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220451%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
+
+## Graph
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221791%22%2C%22topic%22%3A%22Graph%22%7D -->
+- [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/)
 
 ## Mathematics
 
