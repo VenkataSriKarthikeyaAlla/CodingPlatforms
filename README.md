@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 76**
+**Total Solved: 77**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 48 |
+| Array | 49 |
 | String | 4 |
 | Linked-List | 2 |
 | Hash-Table | 3 |
@@ -18,6 +18,9 @@
 | Other | 5 |
 
 ## Array
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220561%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Array Partition](https://leetcode.com/problems/array-partition/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220455%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Assign Cookies](https://leetcode.com/problems/assign-cookies/)
