@@ -1,0 +1,52 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode(int x) : val(x), next(NULL) {}
+ * };
+ */
+class Solution {
+public:
+    int Sizer(ListNode *head)
+    {
+        int c=0;
+        while(head)
+        {
+            c++;
+            head=head->next;
+        }
+        return c;
+    }
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+        int s1=Sizer(headA);
+        int s2=Sizer(headB);
+        if(s1>s2)
+        {
+            for(int i=0;i<s1-s2;i++)
+            {
+                if(headA!=NULL)
+                headA=headA->next;
+            }
+        }
+        if(s1<s2)
+        {
+            for(int i=0;i<s2-s1;i++)
+            {
+                if(headB!=NULL)
+                headB=headB->next;
+            }
+        }
+        while(headA)
+        {
+            if(headA==headB)
+            {
+                return headA;
+            }
+            headA=headA->next;
+            headB=headB->next;
+        }
+        return NULL;
+
+    }
+};
