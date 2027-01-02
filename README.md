@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 80**
+**Total Solved: 81**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 51 |
 | String | 4 |
 | Linked-List | 2 |
-| Hash-Table | 4 |
+| Hash-Table | 5 |
 | Graph | 1 |
 | Mathematics | 10 |
 | Two-Pointers | 1 |
@@ -204,6 +204,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220160%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221796%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220451%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
